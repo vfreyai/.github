@@ -16,5 +16,5 @@ Then ask your agent in plain words, for example "make a 30 second video about X"
 
 - Website: [vfrey.ai](https://vfrey.ai)
 - Docs: [vfrey.ai/docs](https://vfrey.ai/docs)
-- The vfrey skill and video styles for coding agents: [vfreyai/skills](https://github.com/vfreyai/skills)
+- The vfrey skill and video styles for coding agents: [vfreyai/vfrey-skills](https://github.com/vfreyai/vfrey-skills)
 - LinkedIn: [linkedin.com/company/vfrey](https://www.linkedin.com/company/vfrey)
